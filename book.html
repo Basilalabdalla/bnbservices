@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your cleaning or landscaping service in Cork. Fast, easy booking in 60 seconds. Available 24/7.">
+    <title>Book Service | B&B Services Cork</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .booking-hero {
+            background: linear-gradient(135deg, var(--primary-green), var(--primary-orange));
+            padding: 140px 1.5rem 80px;
+            color: white;
+            text-align: center;
+        }
+        
+        .booking-container {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 1.5rem;
+        }
+        
+        .booking-card {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .step-indicator {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .step {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #e5e7eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #6b7280;
+        }
+        
+        .step.active {
+            background: var(--primary-green);
+            color: white;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+        }
+        
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-option {
+            padding: 1.5rem 1rem;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .service-option:hover {
+            border-color: var(--primary-green);
+            background: rgba(22, 155, 98, 0.05);
+        }
+        
+        .service-option.selected {
+            border-color: var(--primary-green);
+            background: rgba(22, 155, 98, 0.1);
+        }
+        
+        .service-option .icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--primary-green), var(--primary-orange));
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .booking-card {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="navbar-brand">
+                <img src="https://www.genspark.ai/api/files/s/WtIZm43D?cache_control=3600" alt="B&B Services Logo" class="logo">
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cleaning.html">Cleaning</a></li>
+                <li><a href="landscaping.html">Landscaping</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="book.html" class="nav-cta active">Book Now</a></li>
+            </ul>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="booking-hero">
+        <h1>Book Your Service 📅</h1>
+        <p>Complete your booking in just 60 seconds!</p>
+    </section>
+
+    <div class="booking-container">
+        <div class="booking-card">
+            <div class="step-indicator">
+                <div class="step active">1</div>
+                <div class="step">2</div>
+                <div class="step">3</div>
+            </div>
+            
+            <h2 style="text-align: center; margin-bottom: 2rem; color: var(--primary-green);">
+                Select Your Service
+            </h2>
+            
+            <form id="bookingForm">
+                <div class="service-grid">
+                    <div class="service-option" data-service="office-cleaning">
+                        <div class="icon">🏢</div>
+                        <div>Office Cleaning</div>
+                    </div>
+                    <div class="service-option" data-service="home-cleaning">
+                        <div class="icon">🏠</div>
+                        <div>Home Cleaning</div>
+                    </div>
+                    <div class="service-option" data-service="garden">
+                        <div class="icon">🌿</div>
+                        <div>Garden Care</div>
+                    </div>
+                    <div class="service-option" data-service="car-cleaning">
+                        <div class="icon">🚗</div>
+                        <div>Car Cleaning</div>
+                    </div>
+                    <div class="service-option" data-service="construction">
+                        <div class="icon">🏗️</div>
+                        <div>Construction</div>
+                    </div>
+                    <div class="service-option" data-service="landscaping">
+                        <div class="icon">🌳</div>
+                        <div>Landscaping</div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Your Name *</label>
+                    <input type="text" required placeholder="John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input type="tel" required placeholder="+353 85 123 4567">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address *</label>
+                    <input type="email" required placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Service Address *</label>
+                    <input type="text" required placeholder="123 Main Street, Cork">
+                </div>
+
+                <div class="form-group">
+                    <label>Property Size (sq meters)</label>
+                    <input type="number" placeholder="100">
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Date *</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Time *</label>
+                    <select required>
+                        <option value="">Select time</option>
+                        <option value="morning">Morning (8am-12pm)</option>
+                        <option value="afternoon">Afternoon (12pm-5pm)</option>
+                        <option value="evening">Evening (5pm-8pm)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Additional Notes</label>
+                    <textarea rows="4" placeholder="Any special requirements or instructions..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <i class="fas fa-check-circle"></i> Submit Booking Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>B&B Services 🍀</h3>
+                <p>Professional cleaning and landscaping services in Cork, Ireland.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="cleaning.html">Cleaning</a></li>
+                    <li><a href="landscaping.html">Landscaping</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +353 85 123 4567</li>
+                    <li><i class="fas fa-envelope"></i> info@bnbservicescork.ie</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 B&B Services Cork. 🇮🇪 Made in Ireland</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/353851234567" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Service selection
+        document.querySelectorAll('.service-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('.service-option').forEach(o => o.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+
+        // Form submission
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('🎉 Thank you! Your booking request has been received. We will contact you shortly to confirm.\n\n✅ A confirmation email has been sent to your address.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

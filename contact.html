@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | B&B Services Cork</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .contact-hero {
+            background: linear-gradient(135deg, var(--primary-green), var(--primary-orange));
+            padding: 140px 1.5rem 80px;
+            color: white;
+            text-align: center;
+        }
+        
+        .contact-container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .contact-card h3 {
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-item i {
+            color: var(--primary-green);
+            font-size: 1.5rem;
+            margin-top: 0.25rem;
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+        }
+        
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="navbar-brand">
+                <img src="https://www.genspark.ai/api/files/s/WtIZm43D?cache_control=3600" alt="B&B Services Logo" class="logo">
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cleaning.html">Cleaning</a></li>
+                <li><a href="landscaping.html">Landscaping</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="book.html" class="nav-cta">Book Now</a></li>
+            </ul>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="contact-hero">
+        <h1>Get in Touch 📞</h1>
+        <p>We're here to help! Contact us for any questions or to book a service.</p>
+    </section>
+
+    <div class="contact-container">
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <div class="contact-card">
+                <h3><i class="fas fa-phone"></i> Call Us</h3>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <strong>Phone:</strong><br>
+                        +353 85 123 4567<br>
+                        <small>Available 24/7</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3><i class="fas fa-envelope"></i> Email Us</h3>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email:</strong><br>
+                        info@bnbservicescork.ie<br>
+                        <small>We respond within 24 hours</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3><i class="fas fa-map-marker-alt"></i> Visit Us</h3>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Location:</strong><br>
+                        Cork, Ireland<br>
+                        <small>Serving all of Cork</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3><i class="fas fa-clock"></i> Working Hours</h3>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Available 24/7</strong><br>
+                        Monday - Sunday<br>
+                        <small>Emergency services available</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card" style="background: linear-gradient(135deg, var(--primary-green), var(--primary-orange)); color: white;">
+                <h3 style="color: white;"><i class="fab fa-whatsapp"></i> WhatsApp</h3>
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp" style="color: white; font-size: 2rem;"></i>
+                    <div>
+                        <strong>Chat with us instantly:</strong><br>
+                        <a href="https://wa.me/353851234567" style="color: white; text-decoration: underline; font-size: 1.1rem;">
+                            Click to WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div>
+            <div class="contact-form">
+                <h2 style="color: var(--primary-green); margin-bottom: 1.5rem;">Send Us a Message</h2>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label>Your Name *</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" required placeholder="john@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="+353 85 123 4567">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Subject *</label>
+                        <input type="text" required placeholder="How can we help?">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message *</label>
+                        <textarea rows="6" required placeholder="Tell us more about your needs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Map Section -->
+    <section style="padding: 80px 1.5rem; background: linear-gradient(135deg, rgba(22, 155, 98, 0.05), rgba(255, 136, 62, 0.05));">
+        <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+            <h2 class="section-title">Serving All of Cork 🇮🇪</h2>
+            <p style="font-size: 1.2rem; color: var(--text-light); margin-bottom: 2rem;">
+                We're proud to serve the entire Cork area with our professional cleaning and landscaping services.
+            </p>
+            <div style="background: white; padding: 2rem; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                <p style="font-size: 1.1rem; color: var(--text-dark);">
+                    <i class="fas fa-map-marker-alt" style="color: var(--primary-green);"></i>
+                    Coverage Area: Cork City and County
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>B&B Services 🍀</h3>
+                <p>Professional cleaning and landscaping services in Cork, Ireland.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="cleaning.html">Cleaning</a></li>
+                    <li><a href="landscaping.html">Landscaping</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +353 85 123 4567</li>
+                    <li><i class="fas fa-envelope"></i> info@bnbservicescork.ie</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 B&B Services Cork. 🇮🇪 Made in Ireland</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/353851234567" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('✅ Thank you for your message! We will get back to you within 24 hours.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

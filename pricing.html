@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing & Subscriptions | B&B Services Cork</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .pricing-hero {
+            background: linear-gradient(135deg, rgba(22, 155, 98, 0.05), rgba(255, 136, 62, 0.05));
+            padding: 140px 1.5rem 80px;
+            text-align: center;
+        }
+        
+        .pricing-container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 1.5rem;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            position: relative;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pricing-card.popular {
+            border: 3px solid var(--primary-green);
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary-green);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        
+        .plan-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+        
+        .plan-price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+        
+        .plan-price span {
+            font-size: 1.2rem;
+            color: var(--text-light);
+        }
+        
+        .plan-description {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+        
+        .plan-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .plan-features li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #f3f4f6;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+        }
+        
+        .plan-features i {
+            color: var(--primary-green);
+            margin-top: 0.2rem;
+        }
+        
+        .pricing-card.silver { border-top: 4px solid #C0C0C0; }
+        .pricing-card.gold { border-top: 4px solid #FFD700; }
+        .pricing-card.platinum { border-top: 4px solid #E5E4E2; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="navbar-brand">
+                <img src="https://www.genspark.ai/api/files/s/WtIZm43D?cache_control=3600" alt="B&B Services Logo" class="logo">
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cleaning.html">Cleaning</a></li>
+                <li><a href="landscaping.html">Landscaping</a></li>
+                <li><a href="pricing.html" class="active">Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="book.html" class="nav-cta">Book Now</a></li>
+            </ul>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pricing-hero">
+        <h1 style="font-size: 2.5rem; color: var(--text-dark); margin-bottom: 1rem;">
+            Pricing & Subscription Plans 💳
+        </h1>
+        <p style="font-size: 1.2rem; color: var(--text-light); max-width: 700px; margin: 0 auto;">
+            Choose the perfect plan for your needs. Save up to 40% with our monthly subscriptions!
+        </p>
+    </section>
+
+    <div class="pricing-container">
+        <div class="pricing-grid">
+            
+            <!-- Silver Plan -->
+            <div class="pricing-card silver">
+                <div class="plan-name">🥉 Silver</div>
+                <div class="plan-price">€99<span>/month</span></div>
+                <p class="plan-description">Perfect for small homes and apartments</p>
+                
+                <ul class="plan-features">
+                    <li><i class="fas fa-check-circle"></i> <span>2× weekly apartment cleaning</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Monthly lawn cutting</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Basic garden maintenance</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>15% discount on extras</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Priority scheduling</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Email support</span></li>
+                </ul>
+                
+                <a href="book.html?plan=silver" class="btn btn-secondary" style="width: 100%;">
+                    Choose Silver
+                </a>
+            </div>
+
+            <!-- Gold Plan (Most Popular) -->
+            <div class="pricing-card gold popular">
+                <span class="popular-badge">⭐ MOST POPULAR</span>
+                <div class="plan-name">🥈 Gold</div>
+                <div class="plan-price">€179<span>/month</span></div>
+                <p class="plan-description">Ideal for busy families and small businesses</p>
+                
+                <ul class="plan-features">
+                    <li><i class="fas fa-check-circle"></i> <span>3× weekly cleaning service</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Weekly garden maintenance</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Monthly car cleaning (FREE)</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Seasonal deep clean</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>25% discount on extras</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Priority scheduling</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Phone & email support</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Flexible rescheduling</span></li>
+                </ul>
+                
+                <a href="book.html?plan=gold" class="btn btn-primary" style="width: 100%;">
+                    Choose Gold
+                </a>
+            </div>
+
+            <!-- Platinum Plan -->
+            <div class="pricing-card platinum">
+                <div class="plan-name">🥇 Platinum</div>
+                <div class="plan-price">€299<span>/month</span></div>
+                <p class="plan-description">Complete property care solution</p>
+                
+                <ul class="plan-features">
+                    <li><i class="fas fa-check-circle"></i> <span>Daily on-demand cleaning</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Full garden management</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Weekly car detailing</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Quarterly deep cleaning</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Emergency services 24/7</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>40% discount on extras</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Personal account manager</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>VIP priority support</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Unlimited rescheduling</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Free power washing (2×/year)</span></li>
+                </ul>
+                
+                <a href="book.html?plan=platinum" class="btn btn-primary" style="width: 100%; background: linear-gradient(135deg, #E5E4E2, #C0C0C0);">
+                    Choose Platinum
+                </a>
+            </div>
+
+        </div>
+
+        <!-- One-Time Services -->
+        <div style="margin-top: 80px;">
+            <h2 style="text-align: center; font-size: 2rem; margin-bottom: 3rem;">
+                One-Time Services 🧹
+            </h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">🏢</span>
+                    <h3>Office Cleaning</h3>
+                    <p>From €45/visit</p>
+                    <a href="book.html?service=office" class="btn btn-secondary">Book Now</a>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🏠</span>
+                    <h3>Home Cleaning</h3>
+                    <p>From €55/visit</p>
+                    <a href="book.html?service=home" class="btn btn-secondary">Book Now</a>
+                </div>
+                
+                <div class="service-card">
+                    <span class="service-icon">🌿</span>
+                    <h3>Garden Care</h3>
+                    <p>From €80/visit</p>
+                    <a href="book.html?service=garden" class="btn btn-secondary">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="features-section">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 class="section-title" style="color: white;">Why Subscribe? 🎁</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span class="feature-icon">💰</span>
+                    <h3>Save Money</h3>
+                    <p>Up to 40% cheaper than one-time bookings</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">📅</span>
+                    <h3>Hassle-Free</h3>
+                    <p>Automatic scheduling, no need to book each time</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">⭐</span>
+                    <h3>Priority Service</h3>
+                    <p>Subscribers get priority scheduling and support</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🔄</span>
+                    <h3>Flexible</h3>
+                    <p>Cancel anytime, no long-term commitment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>B&B Services 🍀</h3>
+                <p>Professional cleaning and landscaping services in Cork, Ireland.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="cleaning.html">Cleaning</a></li>
+                    <li><a href="landscaping.html">Landscaping</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +353 85 123 4567</li>
+                    <li><i class="fas fa-envelope"></i> info@bnbservicescork.ie</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 B&B Services Cork. 🇮🇪 Made in Ireland</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/353851234567" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
